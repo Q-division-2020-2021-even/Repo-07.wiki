@@ -34,8 +34,7 @@
 # Bill of materials:
 |Part name|Material used|specification|fabrication|quantity|
 | ------------- | ------------- |------------|------------ |------------| 
-|Outer side wall|Acrylic sheet|25\20\0.3|Cutting|2|
-|Inner side wall|Acrylic sheet|25\20\0.3|Cutting|2|
+|Body|wood|25\20\0.3|Cutting|2|
 |Gripper|Steel|-|-|2|
 |Cymbals|Steel|Wt=100gm|-|2|
 |Arduino uno|-|5V|-|1|
