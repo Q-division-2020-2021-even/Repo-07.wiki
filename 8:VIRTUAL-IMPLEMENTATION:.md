@@ -35,7 +35,7 @@
 |Part name|Material used|specification|fabrication|quantity|
 | ------------- | ------------- |------------|------------ |------------| 
 |Body|wood|25\20\0.3|Cutting|2|
-|Gripper|Aluminium|-|-|2|
+|Gripper|Aluminium|-|Cutting|2|
 |Cymbals|Aluminium|Wt=100gm|-|2|
 |Arduino uno|-|5V|-|1|
 |Bolts|Aluminium |L=5.5cm D=0.4cm T=0.15cm|-|10|
