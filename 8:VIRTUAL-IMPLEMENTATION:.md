@@ -1,3 +1,6 @@
+# Flow Chart:
+![](https://user-images.githubusercontent.com/83569466/125870940-2b7b3541-a707-485f-a0e8-f412b1ecc2d0.png)
+
 # Motor Sizing:
 ###  1. Weight of the musical bot=3kg.
 ###  2. Number of DC motors required is=2.
