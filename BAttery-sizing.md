@@ -1,11 +1,30 @@
+# Flow Chart:
+![](https://user-images.githubusercontent.com/83569466/125916570-5896cb1a-294e-4a31-9193-7e76bedea899.png)
+
+# Motor Sizing:
+* Torque required for the motor:
+* Diameter of the shaft required=7cm=70mm
+* Total mass=320gm
+* Torque=mass*diameter of the shaft/2
+* Torque=0.32*8/2=1.28 kg-cm
+* FOS=1.2*TorqueFOS=1.28*1.2=1.536 kg-cm
+
+**SERVO MODEL: TOWER PRO SG 90**
+
+# Battery sizing:
+* Total of battery sizing in subsystem 01=5v/1095mA
+* Total of battery sizing in subsystem 02=5v/130mA
+     
+             Total:5v/1225
+
 # Bill of materials:
-|Part name|Material used|specification|fabrication|quantity|
-| ------------- | ------------- |------------|------------ |------------| 
-|Body|wood|25\20\0.3|Cutting|2|
-|Gripper|Aluminium|-|Cutting|2|
-|Cymbals|Aluminium|Wt=100gm|-|2|
-|Arduino uno|-|5V|-|1|
-|Bolts|Aluminium |L=5.5cm D=0.4cm T=0.15cm|-|10|
-|Nuts|Aluminium |D=4mm T=3mm|-|10|
-|LED|-|5mm,2.2V|-|1|
-|DC motor|-|12V,60rpm|-|2|
+|SL NO|PART NAME|MATERIAL|DESCRIPTION|QUANTITY|
+|-----|---------|--------|-----------|--------|
+|01|Servo motor|-------|5gm-cm,360*|01|
+|02|Cymbals|Steel|Cymbals with size 8cmsx8cmsx3cms and they weigh in 255gms|02|
+|03|Wooden Plank|Wood||01|
+|04|LED Light|Plastic|Green and Red|01|
+|05|Display|--|16cm*2cm|01|
+|06|Switch|Plastic||01|
+|07|OLED Display|----||01|
+|08|Electronic Buzzer|Plastic|2cm*2cm|01|
