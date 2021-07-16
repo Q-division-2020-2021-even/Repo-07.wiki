@@ -24,10 +24,10 @@
 |02|Cymbals|Steel|Cymbals with size 8cmsx8cmsx3cms and they weigh in 255gms|02|
 |03|Wooden Plank|Wood||01|
 |04|Gripper|Aluminium||02|
-|04|LED Light|Plastic|Green and Red|01|
-|05|Display|--|16cm*2cm|01|
-|06|Switch|Plastic||01|
-|07|OLED Display|----||01|
-|08|Electronic Buzzer|Plastic|2cm*2cm|01|
-|09|Nuts|Aluminium|1cm in diameter, 4mm in width|06|
+|05|LED Light|Plastic|Green and Red|01|
+|06|Display|--|16cm*2cm|01|
+|07|Switch|Plastic||01|
+|08|OLED Display|----||01|
+|09|Electronic Buzzer|Plastic|2cm*2cm|01|
+|10|Nuts|Aluminium|1cm in diameter, 4mm in width|06|
 
