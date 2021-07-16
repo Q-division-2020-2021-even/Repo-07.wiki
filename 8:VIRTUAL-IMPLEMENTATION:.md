@@ -1,5 +1,5 @@
 # Flow Chart:
-![](https://user-images.githubusercontent.com/83569466/125870940-2b7b3541-a707-485f-a0e8-f412b1ecc2d0.png)
+![](https://user-images.githubusercontent.com/83569466/125889068-62b3c779-10d5-43fe-94cf-02a70338ba1d.png)
 
 # Motor Sizing:
 ###  1. Weight of the musical bot=3kg.
