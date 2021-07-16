@@ -28,3 +28,5 @@
 |06|Switch|Plastic||01|
 |07|OLED Display|----||01|
 |08|Electronic Buzzer|Plastic|2cm*2cm|01|
+|09|Nuts|Aluminium|1cm in diameter, 4mm in width|06|
+
